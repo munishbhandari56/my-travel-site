@@ -3,8 +3,8 @@
    ========================================================== */
 const BUSINESS = {
   name: "Pahadi Trails",
-  phone: "+91 98765 43210",        // shown on the site
-  whatsapp: "+919876543210",         // country code + number, digits only
+  phone: "+91 75087 94756",        // shown on the site
+  whatsapp: "+917508794756",         // country code + number, digits only
   email: "hello@pahaditrails.com",
   address: "Mall Road, Shimla, Himachal Pradesh 171001",
 };
